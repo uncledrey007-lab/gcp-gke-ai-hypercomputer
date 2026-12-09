@@ -1,0 +1,24 @@
+apiVersion: jobset.x-k8s.io/v1alpha2
+kind: JobSet
+metadata:
+  name: llm-distributed-finetune
+  namespace: ai-workloads
+  labels:
+    kueue.x-k8s.io/queue-name: llm-training-queue
+spec:
+  replicatedJobs:
+  - name: workers
+    replicas: 2
+    template:
+      spec:
+        parallelism: 2
+        completions: 2
+        backoffLimit: 0
+        template:
+          spec:
+            containers:
+            - name: pytorch-trainer
+              image: us-docker.pkg.dev/deeplearning-platform-release/gcr.io/pytorch-gpu.2-2.py310:latest
+              resources:
+                limits:
+                  https://nvidia.com: 1
