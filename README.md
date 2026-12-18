@@ -1,4 +1,4 @@
-![Architecture & IaC Validation](https://github.com/uncledrey007-lab/gcp-gke-ai-hypercomputer/actions/workflows/ci.yml/badge.svg)
+![Architecture & IaC Validation](https://github.com/uncledrey007-lab/gcp-gke-ai-hypercomputer/actions/workflows/ci.yml/badge.svg?branch=main)
 
 # GKE AI Hypercomputer Architecture Blueprint
 
