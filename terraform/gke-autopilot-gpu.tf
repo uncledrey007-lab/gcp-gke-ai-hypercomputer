@@ -24,7 +24,7 @@ resource "google_container_node_pool" "ai_inference_mig_pool" {
     }
 
     oauth_scopes = [
-      "https://googleapis.com"
+      "https://https://googleapis.com"
     ]
   }
 }
